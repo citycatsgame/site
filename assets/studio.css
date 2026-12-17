@@ -75,6 +75,7 @@ h2{font-size:clamp(2.2rem,4.6vw,3.4rem);line-height:1}
 .game-lo{background:var(--sea);color:var(--sea-ink)}
 .game-pp{background:var(--felt);color:var(--felt-ink);grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
 .game-pp .media{order:2}
+.game-msw{background:#ffe3ea;color:#4a3b52}
 .media{position:relative;display:grid;place-items:center;min-height:100%}
 .halo{position:absolute;width:min(92%,400px);aspect-ratio:1;border-radius:50%;background:var(--sea-deep)}
 .halo::after{content:"";position:absolute;inset:14%;border-radius:50%;border:2px dashed rgba(255,255,255,.55)}
@@ -105,6 +106,8 @@ h2{font-size:clamp(2.2rem,4.6vw,3.4rem);line-height:1}
 .game-lo .store:hover{background:#13586d}
 .game-pp .store{background:var(--gold);color:var(--felt)}
 .game-pp .store:hover{background:#f1d48d}
+.game-msw .store{background:#4a3b52;color:#fff}
+.game-msw .store:hover{background:#61506b}
 
 /* the next game: a lit window */
 .next{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,48px);
